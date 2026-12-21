@@ -259,6 +259,8 @@ repo 內附 `.claude/skills/qwenasr/SKILL.md`，把上述用法（含各 profile
 
 ## 安裝與更新
 
+若只想先測試單段錄音、暫時不想下載 Windows 壓縮包與模型檔，可先[在瀏覽器免安裝試跑 OpenVINO 純 CPU 版](https://socialistic.ai/zh-Hant/skill/qwenasrminitool-8c693f?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink)（僅適合短音檔測試；完整離線處理、GPU 加速與 TEA／Breeze 模型請使用下方本機版）。
+
 ### 免安裝 EXE（推薦）
 
 至 [GitHub Releases](https://github.com/dseditor/QwenASRMiniTool/releases) 下載 **QwenASR-WebView** 版壓縮包，
